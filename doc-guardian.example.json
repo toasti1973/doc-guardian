@@ -1,0 +1,14 @@
+{
+  "language": "en",
+  "changelog": {
+    "includeAuthor": true,
+    "commitTypes": ["feat", "fix", "docs", "refactor", "perf", "test", "chore"],
+    "outputFile": "CHANGELOG.md"
+  },
+  "documentation": {
+    "includeExamples": true,
+    "includeDeprecated": true,
+    "minifyDescriptions": false
+  },
+  "exclude": ["node_modules", "dist", "build", "*.test.ts", "*.spec.ts", "*.test.js", "*.spec.js", "coverage"]
+}
